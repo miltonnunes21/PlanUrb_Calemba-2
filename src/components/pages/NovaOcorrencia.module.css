@@ -1,0 +1,29 @@
+.novaocorrencia_container {
+    width: 450px;
+    margin: 0 auto;
+    padding: 3em;
+}
+
+.novaocorrencia_container {
+    width: 450px;
+    margin: 0 auto;
+    padding: 3em;
+}
+
+.novaocorrencia_container h1 {
+    background-color: #222;
+    color: #ffbb33;
+    padding: 0.5em;
+    border-radius: 10px;
+    text-align: center;
+    font-size: 1.5em;
+    margin-bottom: 1em;
+}
+
+.novaocorrencia_container p {
+    font-weight: bold;
+    color: #555;
+    font-size: 1.1em;
+    text-align: center;
+    margin-bottom: 1.5em;
+}

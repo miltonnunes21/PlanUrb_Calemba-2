@@ -1,0 +1,47 @@
+.form {
+    width: 100%;
+    margin: 2em 0;
+}
+
+.form_control {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 1em;
+}
+
+.form_control label {
+    margin-bottom: .6em;
+    font-weight: bold;
+}
+
+.form_control input,
+.form_control select,
+.form_control textarea {
+    padding: .7em;
+    border-radius: 10px;
+    border: 1px solid #7b7b7b;
+}
+
+.form_control input::placeholder {
+    color: #7b7b7b;
+}
+
+.submit_btn {
+    background-color: #222;
+    color: #fff;
+    padding: 0.7em 1.2em;
+    text-decoration: none;
+    transition: 0.5s;
+    cursor: pointer;
+    border: none;
+    border-radius: 10px;
+}
+
+.submit_btn:hover {
+    color: #ffbb33;
+}
+
+.error_message {
+    color: #e53935;
+    margin-top: 0.5em;
+}
